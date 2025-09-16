@@ -1,0 +1,371 @@
+.App {
+  font-family: sans-serif;
+   text-align: center; 
+   
+}
+
+.app-bar-container{
+  margin-bottom: 20px;
+}
+/* nav {
+  ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+  }
+} */
+/* Home.css */
+
+/* Background for home page */
+.home-bg {
+  background: url("/images/banner6.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Main container */
+.home {
+  max-width: 700px;
+  width: 100%;
+}
+
+/* Title */
+.home-title {
+  text-align: center;
+  color: #ff7043;
+  font-weight: bold;
+}
+/* .banner-container{
+  width:30px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+} */
+
+/* Paper card */
+.MuiPaper-root {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+/* Radio button labels styling */
+.MuiFormControlLabel-root {
+  margin-right: 15px;
+  margin-bottom: 10px;
+}
+
+/* Date input */
+input[type="date"] {
+  width: 100%;
+  max-width: 200px;
+  font-size: 16px;
+}
+
+/* Search button hover effect */
+.MuiButton-root:hover {
+  background-color: #ff5722;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .MuiFormControlLabel-root {
+    width: 45%;
+  }
+
+  input[type="date"] {
+    width: 100%;
+  }
+}
+
+
+.search-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.home-title {
+  margin-bottom: 15px;
+  color: #1976d2;
+  font-weight: bold;
+}
+
+
+
+
+/* Container */
+.bus-list-container {
+  font-family: "Roboto", sans-serif;
+  margin-top: 40px;
+}
+
+/* Filter Panel */
+.filter-panel {
+  background: #ffffff;
+  margin-top:30px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.filter-panel:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Filters Heading */
+.filter-panel h6 {
+  color: #1976d2;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Checkbox Styling */
+.MuiFormControlLabel-root {
+  margin-left: 0;
+}
+
+.MuiCheckbox-root {
+  color: #1976d2 !important;
+}
+
+/* Price Range Text */
+.price-range {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Bus Cards */
+.bus-card {
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.bus-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Card Content */
+.bus-card h6 {
+  font-weight: bold;
+}
+
+.bus-type {
+  font-size: 12px;
+  color: #1976d2;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Book Now Button */
+.book-btn {
+  background-color: #1976d2 !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.book-btn:hover {
+  background-color: #125ca1 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-panel {
+    margin-bottom: 20px;
+  }
+}
+
+.seat-booking {
+  text-align: center;
+  margin-top: 30px;
+  /* background: url("/images/bus2.jpg") no-repeat center center fixed;
+  background-size: cover; */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+.confirmation {
+  text-align: center;
+  margin-top: 50px;
+  /* background: url("/images/bus3.jpg") no-repeat center center fixed;
+  background-size: cover; */
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.success {
+  color: #2e7d32;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+
+/* .success {
+  color: green;
+  font-weight: bold;
+  /* font-size: 18px;
+} */
+
+/* login */
+.Login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #f3f9f4; /* light greenish background */
+  padding: 20px;
+}
+
+/* Form box */
+.login-form {
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  
+}
+
+.login-form h2 {
+  margin-bottom: 25px;
+  color:#1976d2;/* Agri green */
+  font-size: 22px;
+}
+
+/* Error text */
+.error-text {
+  font-size: 12px;
+  color: red;
+  margin: 4px 0 12px 4px;
+  text-align: left;
+}
+
+/* Button */
+.login-btn {
+  background: #1976d2;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.2s ease-in-out;
+}
+
+.login-btn:hover {
+  
+  background:#1976d2;
+}
+ .back-btn{
+    background: #1976d2 !important;;
+  /* width: 100%; */
+  padding: 12px;
+  color: white !important;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.2s ease-in-out;
+}
+  .back-btn:hover{
+    background: #1976d2;
+  }
+
+
+/* Signup link */
+.register-link {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-link a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+
+
+/* Signup */
+.Register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #f3f9f4; /* light green background */
+  padding: 20px;
+}
+
+
+/* Form box */
+.register-form {
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.register-form h2 {
+  margin-bottom: 25px;
+  color: #1976d2; /* Agri green */
+  font-size: 22px;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background:#1976d2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease-in-out;
+}
+
+.register-btn:hover {
+    
+  background:#1976d2;
+}
+
+/* Login link */
+.login-link {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-link a {
+  color:#1976d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
